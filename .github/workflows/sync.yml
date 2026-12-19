@@ -14,11 +14,16 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 100
     steps:
       - uses: actions/checkout@v4
       - name: Dopuni najstarije rezultate
-        run: python3 scripts/sync_catalog.py --limit 60
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python3 scripts/sync_catalog.py --limit 60
+          else
+            python3 scripts/sync_catalog.py --limit 900
+          fi
       - name: Spremi promjene
         run: |
           git config user.name "github-actions[bot]"
