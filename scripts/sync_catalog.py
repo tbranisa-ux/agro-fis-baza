@@ -138,8 +138,8 @@ def main():
     args = argparse.ArgumentParser()
     args.add_argument("--limit", type=int, default=30)
     opts = args.parse_args()
-    if not 1 <= opts.limit <= 60:
-        args.error("limit must be 1–60")
+    if not 1 <= opts.limit <= 900:
+        args.error("limit must be 1–900")
     today = dt.date.today().isoformat()
     dest = ROOT / "catalog.json"
     db = json.loads(dest.read_text(encoding="utf-8"))
@@ -157,11 +157,12 @@ def main():
         p.update(name=name, sourceUrl=url)
         products.append(p)
     # Refresh the oldest or still unvisited entries first. No parallel traffic.
-    pending = sorted(products, key=lambda p: p.get("checkedAt") or "")
+    pending = sorted(products, key=lambda p: p.get("lastAttemptAt") or p.get("checkedAt") or "")
     for p in pending[:opts.limit]:
         if not rules.can_fetch(AGENT, p["sourceUrl"]):
             continue
         time.sleep(delay)
+        p["lastAttemptAt"] = today
         try:
             p.update(parse_detail(fetch(p["sourceUrl"]), p["sourceUrl"], today))
         except HTTPError as exc:
