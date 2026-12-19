@@ -1,0 +1,30 @@
+name: Dopuna kataloga SZB
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/sync.yml"
+  schedule:
+    - cron: "23 3 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: szb-catalog-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Dopuni najstarije rezultate
+        run: python3 scripts/sync_catalog.py --limit 60
+      - name: Spremi promjene
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Osvježi javne podatke kataloga SZB"
+            git push
+          fi
