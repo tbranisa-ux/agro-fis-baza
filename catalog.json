@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "https://szb.kfs.hr/sredstvo/",
   "officialSource": "https://fis.mps.hr/fis/javna-trazilica-szb/",
-  "indexCheckedAt": "2026-12-19",
+  "indexCheckedAt": "2026-12-20",
   "sourceCount": 894,
   "detailCount": 894,
   "products": [
@@ -79,12 +79,12 @@
       ],
       "registrationStatus": "UKINUT",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "\"KARBICURE\"",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/karbicure/",
       "registrationDates": "2021-09-23 — vrijedi do 2028-09-14",
       "purpose": "fungicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-7c652306f955465c",
@@ -115,12 +115,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "'ADENGO'",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/adengo-up-i-320-20-23-03-169/",
       "registrationDates": "2024-02-22 — vrijedi do 2029-08-01",
       "purpose": "herbicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-f36c28116035476f",
@@ -151,12 +151,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "'DUETT TURBO'",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/duett-turbo-up-i-320-20-24-03-138/",
       "registrationDates": "2024-12-11 — vrijedi do 2030-12-31",
       "purpose": "fungicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-43a071900882523f",
@@ -183,12 +183,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "'MOSPILAN 20 SP'",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/mospilan-20-sp-up-i-320-20-26-03-114/",
       "registrationDates": "2026-11-10 — vrijedi do 2030-04-30",
       "purpose": "insekticid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-066877aa3fd635d5",
@@ -212,12 +212,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "'PANTERA 40 EC'",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/pantera-40-ec/",
       "registrationDates": "2026-11-20 — vrijedi do 2028-12-31",
       "purpose": null,
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-63f5cae9c44698b2",
@@ -249,12 +249,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "'SUMIALFA 5FL'",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/sumialfa-5fl/",
       "registrationDates": "2024-12-11 — vrijedi do 2032-05-31",
       "purpose": "insekticid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-1d35f52c84101d30",
@@ -280,12 +280,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "'TRAILER 750 WG'",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/trailer-750-wg/",
       "registrationDates": "2026-11-10 — vrijedi do 2028-10-31",
       "purpose": "herbicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-bcb656b146f9eb4d",
@@ -303,12 +303,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "'VIBALLA EC'",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/viballa-ec/",
       "registrationDates": "2026-11-10 — vrijedi do 2031-08-05",
       "purpose": "herbicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-0b1d274f2f804daf",
@@ -327,12 +327,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "1,4SIGHT",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/1-4sight/",
       "registrationDates": "2020-10-29 — vrijedi do 2030-06-30",
       "purpose": "regulator rasta",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-f22ec5f104eee4d4",
@@ -375,12 +375,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ABANTO",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/abanto/",
       "registrationDates": "2018-10-03 — vrijedi do 2033-08-31",
       "purpose": "insekticid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-743cb80230d53a36",
@@ -405,12 +405,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ACAROIL SC",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/acaroil-sc/",
       "registrationDates": "2023-07-10 — vrijedi do 2031-08-31",
       "purpose": "akaricid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-9ff37b99dd8cc2eb",
@@ -434,12 +434,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ACCOUNT",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/account/",
       "registrationDates": "2024-04-29 — vrijedi do 2032-08-15",
       "purpose": "insekticid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-df1c4ab7dbf66d30",
@@ -461,12 +461,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ACCURATE 200 WG",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/accurate-200-wg/",
       "registrationDates": "2021-06-21 — vrijedi do 2029-03-31",
       "purpose": "herbicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-3f132406d6fae5b7",
@@ -484,12 +484,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ACETOGAL",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/acetogal/",
       "registrationDates": "2025-10-21 — vrijedi do 2034-02-28",
       "purpose": "insekticid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-76f9ec64bfe593a6",
@@ -507,12 +507,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ACTELLIC 50 EC",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/actellic-50-ec/",
       "registrationDates": "2004-07-14 — vrijedi do 2028-12-31",
       "purpose": "insekticid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-40a62d7648772de5",
@@ -530,12 +530,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ACTELLIC DIMNI GENERATOR",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/actellic-dimni-generator/",
       "registrationDates": "2015-04-08 — vrijedi do 2028-07-31",
       "purpose": "insekticid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-9d5c2fc1f1168e26",
@@ -564,12 +564,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ACTICLASTER",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/acticlaster/",
       "registrationDates": "2021-11-17 — vrijedi do 2032-01-31",
       "purpose": "fungicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-8a1bc6c3a5615fdd",
@@ -594,12 +594,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ACTLET F",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/actlet-f/",
       "registrationDates": "2021-02-04 — vrijedi do 2028-07-31",
       "purpose": "fungicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-dde06d7fa2ac231f",
@@ -630,12 +630,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ADENGO",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/adengo/",
       "registrationDates": "2015-04-14 — vrijedi do 2029-08-01",
       "purpose": "herbicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-5b6ef36f287cab12",
@@ -674,12 +674,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "AFFIRM",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/affirm/",
       "registrationDates": "2011-11-04 — vrijedi do 2033-11-04",
       "purpose": "insekticid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-15222166f75abaee",
@@ -707,12 +707,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "AFFIRM OPTI",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/affirm-opti/",
       "registrationDates": "2018-03-26 — vrijedi do 2030-04-30",
       "purpose": "insekticid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-5c6ac3c08890a02e",
@@ -743,12 +743,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "AFRASA TRIPLE WG",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/afrasa-triple-wg/",
       "registrationDates": "2023-07-07 — vrijedi do 2029-08-31",
       "purpose": "fungicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-2bac87294dbedb66",
@@ -773,12 +773,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "AFRODYTA 250 SC",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/afrodyta-250-sc/",
       "registrationDates": "2024-04-05 — vrijedi do 2030-12-31",
       "purpose": "fungicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-922825e5f292c92c",
@@ -802,12 +802,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "AGIL 100 EC",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/agil-100-ec/",
       "registrationDates": "1998-07-06 — vrijedi do 2029-11-30",
       "purpose": "herbicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-78431b4e614d504f",
@@ -863,12 +863,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "AIRONE SC",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/airone-sc/",
       "registrationDates": "2019-08-09 — vrijedi do 2029-01-01",
       "purpose": "fungicid baktericid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-e76c1e943ac1a0b8",
@@ -893,12 +893,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "AKRIS",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/akris/",
       "registrationDates": "2017-12-27 — vrijedi do 2029-09-01",
       "purpose": "herbicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-00ea627884edc9de",
@@ -917,12 +917,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ALCOBAN",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/alcoban/",
       "registrationDates": "2021-07-27 — vrijedi do 2030-08-31",
       "purpose": "fungicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-335b8150685586ee",
@@ -942,12 +942,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ALFIL",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/alfil/",
       "registrationDates": "2015-08-20 — vrijedi do 2029-04-30",
       "purpose": "fungicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-4a1dbe39e0b7321c",
@@ -967,12 +967,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ALFIL WG",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/alfil-wg/",
       "registrationDates": "2015-08-20 — vrijedi do 2029-04-30",
       "purpose": "fungicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-773eafa373ceec4e",
@@ -1003,12 +1003,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ALIETTE FLASH",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/aliette-flash/",
       "registrationDates": "2006-11-27 — vrijedi do 2028-12-31",
       "purpose": "fungicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-391749011499739d",
@@ -1044,12 +1044,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ALISTER NEW",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/alister-new/",
       "registrationDates": "2025-03-04 — vrijedi do 2032-01-15",
       "purpose": "herbicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-dcdd566e4d652619",
@@ -1073,12 +1073,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ALLUM",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/allum/",
       "registrationDates": "2021-06-10 — vrijedi do 2029-04-30",
       "purpose": "fungicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-ee797db0972cad72",
@@ -1096,12 +1096,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ALPHAGUARD",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/alphaguard/",
       "registrationDates": "2025-10-20 — vrijedi do 2034-02-28",
       "purpose": "insekticid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-3a0337e5b46ee243",
@@ -1125,12 +1125,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "AMALINE FLOW",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/amaline-flow/",
       "registrationDates": "2013-03-22 — vrijedi do 2030-03-21",
       "purpose": "fungicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-a06680e835c036b8",
@@ -1155,12 +1155,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "AMBRILIA",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/ambrilia/",
       "registrationDates": "2025-08-12 — vrijedi do 2033-10-31",
       "purpose": "fungicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-fcf07b2bbda61c6b",
@@ -1178,12 +1178,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "AMIDIR",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/amidir/",
       "registrationDates": "2018-02-14 — vrijedi do 2029-12-31",
       "purpose": "regulator rasta",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-a7b6231fa86f28cc",
@@ -1205,12 +1205,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "AMISTAR 250 SC",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/amistar-250-sc/",
       "registrationDates": "2009-06-29 — vrijedi do 2030-12-31",
       "purpose": "fungicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-20a616b1c151feb4",
@@ -1243,12 +1243,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "AMISTAR ERA 240 EC",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/amistar-era-240-ec/",
       "registrationDates": "2025-08-13 — vrijedi do 2030-12-31",
       "purpose": "fungicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-8c7e66e5c5e7540b",
@@ -1284,12 +1284,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "AMISTAR GOLD",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/amistar-gold/",
       "registrationDates": "2016-02-09 — vrijedi do 2029-12-31",
       "purpose": "fungicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-082bc3cfba6b4d8a",
@@ -1314,12 +1314,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "AMPEXIO",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/ampexio/",
       "registrationDates": "2018-08-14 — vrijedi do 2030-07-01",
       "purpose": "fungicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-cf84895559ac5993",
@@ -1348,12 +1348,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "AMPLIGO",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/ampligo/",
       "registrationDates": "2017-04-19 — vrijedi do 2029-03-31",
       "purpose": "insekticid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-4c05448766fefad3",
@@ -1371,12 +1371,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ANTAK",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/antak/",
       "registrationDates": "2017-06-05 — vrijedi do 2030-08-31",
       "purpose": "regulator rasta",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-056c03894a24630d",
@@ -1414,12 +1414,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "APACHE",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/apache/",
       "registrationDates": "2017-07-13 — vrijedi do 2029-04-30",
       "purpose": "insekticid akaricid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-ad765dc8d6ba336c",
@@ -1459,12 +1459,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "APRON XL 350 ES",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/apron-xl-350-es/",
       "registrationDates": "2011-07-25 — vrijedi do 2028-07-25",
       "purpose": "fungicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-a74efd142708e39f",
@@ -1504,12 +1504,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "AQUICINE",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/aquicine/",
       "registrationDates": "2024-01-08 — vrijedi do 2032-01-31",
       "purpose": "fungicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-d5093f2d5ee52c7d",
@@ -1538,12 +1538,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ARBITER",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/arbiter/",
       "registrationDates": "2024-03-05 — vrijedi do 2030-12-31",
       "purpose": "herbicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-91d31ef69c0f6449",
@@ -1612,12 +1612,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ARDEE SUPER 360",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/ardee-super-360/",
       "registrationDates": "2024-02-16 — vrijedi do 2029-12-31",
       "purpose": "herbicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-5ea7978d74aa5d33",
@@ -1647,12 +1647,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ARGO",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/argo/",
       "registrationDates": "2005-06-20 — vrijedi do 2028-12-31",
       "purpose": "fungicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-4d8ef6733a3061fb",
@@ -1671,12 +1671,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ARGOS",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/argos/",
       "registrationDates": "2020-12-28 — vrijedi do 2030-04-30",
       "purpose": "regulator rasta fumigant",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-af108d795c52a1bf",
@@ -1715,12 +1715,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ARMETIL 25",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/armetil-25/",
       "registrationDates": "2020-12-28 — vrijedi do 2029-06-30",
       "purpose": "fungicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-2fa54842a6d23024",
@@ -1745,12 +1745,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ARMETIL F",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/armetil-f/",
       "registrationDates": "2024-08-02 — vrijedi do 2031-02-15",
       "purpose": "fungicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-1a91389948fbad11",
@@ -1769,12 +1769,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ARTEMIDE",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/artemide/",
       "registrationDates": "2024-07-23 — vrijedi do 2032-08-31",
       "purpose": "insekticid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-3646d4020b59ef76",
@@ -1799,12 +1799,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ARVALIN",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/arvalin/",
       "registrationDates": "2020-06-25 — vrijedi do 2030-04-30",
       "purpose": "rodenticid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-fa23c989de110f00",
@@ -1824,12 +1824,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ASCOT",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/ascot/",
       "registrationDates": "2016-04-28 — vrijedi do 2029-03-31",
       "purpose": "insekticid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-ffcd01526c4f87fe",
@@ -1863,12 +1863,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ASCRA XPRO",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/ascra-xpro/",
       "registrationDates": "2017-12-01 — vrijedi do 2029-07-31",
       "purpose": "fungicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-1cc65f3677b961f4",
@@ -1928,12 +1928,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ASSET FIVE",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/asset-five/",
       "registrationDates": "2019-07-12 — vrijedi do 2028-08-31",
       "purpose": "insekticid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-48cbfec79a22a808",
@@ -1952,12 +1952,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "ASTRAL 40 OD",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/astral-40-od/",
       "registrationDates": "2022-03-07 — vrijedi do 2030-12-31",
       "purpose": "herbicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-36a481fde2fa0ee3",
@@ -30927,12 +30927,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "´CORAGEN 20 SC´",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/coragen-20-sc-up-i-320-20-23-03-40/",
       "registrationDates": "2023-07-05 — vrijedi do 2030-04-30",
       "purpose": "insekticid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-53c49e6c67dffaa3",
@@ -30951,12 +30951,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "´FOLPAN 80 WDG´",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/folpan-80-wdg-up-i-320-20-19-03-18/",
       "registrationDates": "2019-07-09 — vrijedi do 2029-07-31",
       "purpose": "fungicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     },
     {
       "id": "szb-befa2f4750cbe531",
@@ -30975,12 +30975,12 @@
       ],
       "registrationStatus": "REGISTRIRAN",
       "detailStatus": "parsed",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "name": "’MERPAN 80 WDG’",
       "sourceUrl": "https://szb.kfs.hr/sredstvo/merpan-80-wdg-up-i-320-20-19-03-19/",
       "registrationDates": "2019-07-08 — vrijedi do 2033-12-31",
       "purpose": "fungicid",
-      "lastAttemptAt": "2026-12-19"
+      "lastAttemptAt": "2026-12-20"
     }
   ]
 }
